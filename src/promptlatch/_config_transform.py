@@ -10,7 +10,14 @@ from detect_secrets.custom_types import NamedIO
 from detect_secrets.transformers import config as native
 
 # transformers/config.py is identical in these releases.
-_SUPPORTED_VERSION = version("bc-detect-secrets") in {"1.5.50", "1.5.51", "1.5.52"}
+_SUPPORTED_VERSION = version("bc-detect-secrets") in {
+    "1.5.50",
+    "1.5.51",
+    "1.5.52",
+    "1.5.53",
+    "1.5.54",
+    "1.5.55",
+}
 _NATIVE_FUNCTIONS = (
     native.ConfigFileTransformer.parse_file,
     native.EagerConfigFileTransformer.parse_file,
